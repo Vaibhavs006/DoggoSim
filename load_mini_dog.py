@@ -3,7 +3,6 @@ import pybullet_data
 import time
 import math
 import csv
-import os
 
 # Connect to PyBullet GUI
 client = p.connect(p.GUI)
